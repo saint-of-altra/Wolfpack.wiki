@@ -16,7 +16,7 @@ The very basics:
 **Roles**
 Alpha - Aggressive player. 
 
-PvE: Speed masters. Do stuff fast. Usually the player who wellskates across every gap in the strike.
+PvE: Speed masters. Usually works on speed-based objectives and knows movement tech.
 
 PvP: Masters the use of cover and controlled aggression to take out groups of enemies.
 
