@@ -16,13 +16,13 @@ The very basics:
 **Roles**
 Alpha - Aggressive player. 
 
-PvE:
+PvE: Speed masters. Do stuff fast. Usually the player who wellskates across every gap in the strike.
 
 PvP: Masters the use of cover and controlled aggression to take out groups of enemies.
 
 Examples of PvE and PvP Alphas in Destiny 2:
 
->PvE:
+>PvE: (pending)
 
 >PvP: Sweep. Strong controlled aggression, violently removes flankers from the equation when needed.
 
@@ -30,31 +30,31 @@ Beta - Flex/1v1 duelist. Plays partially into other roles when needed, but also 
 
 Examples of PvE and PvP Betas in Destiny 2
 
->PvE
+>PvE: (pending)
 
 >PvP: Kikuri. Calls out enemy location with Wish-Ender, takes 1v1s and wins with ease via knowledge of her entire loadout.
 
 Gamma - Defensive player.
 
-PvE:
+PvE: Area lockdown, crowd clear. Stationary/slow-moving objective masters.
 
 PvP: Masters rotation between points of interest and how to keep space for the team while supplying suppressive fire and support from the mid line.
 
 Examples of PvE and PvP Gammas in Destiny 2:
 
->PvE:
+>PvE: (pending)
 
 >PvP: Sunny. Strong shutdown tools, build focuses on removing enemy abilities and applying strong debuffs to make the Alpha's and Beta's job easier.
 
 Omega - Tactician of the team. 
 
-PvE:
+PvE: Alarm clock for the wipe timers, usually enjoys taking timer-based mechanics like Golgoroth's Gaze.
 
 PvP: Masters precision weapons and information gathering/lots of callouts to help the team win effectively. 
 
 Examples of PvE and PvP Omegas in Destiny 2:
 
->PvE:
+>PvE: (pending)
 
 >PvP: Viole. Strong focus on info-gathering and callouts with a secondary focus on removing HVTs from play via sniping skills and a long-range loadout.
 
