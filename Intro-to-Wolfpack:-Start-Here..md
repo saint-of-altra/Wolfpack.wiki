@@ -18,13 +18,13 @@ Alpha - Aggressive player.
 
 PvE: Speed masters. Usually works on speed-based objectives and knows movement tech.
 
-PvP: Masters the use of cover and controlled aggression to take out groups of enemies.
+PvP: Masters the use of cover and controlled aggression to break open engagements.
 
 Examples of PvE and PvP Alphas in Destiny 2:
 
 >PvE: (pending)
 
->PvP: Sweep. Strong controlled aggression, violently removes flankers from the equation when needed.
+>PvP: Sweep. Strong controlled aggression, crashes into enemy formations to break open fight for Beta and Gamma to pick out enemies.
 
 Beta - Flex/1v1 duelist. Plays partially into other roles when needed, but also is a strong duelist and wins their 1v1s within a team setting easily.
 
@@ -32,7 +32,7 @@ Examples of PvE and PvP Betas in Destiny 2
 
 >PvE: (pending)
 
->PvP: Kikuri. Calls out enemy location with Wish-Ender, takes 1v1s and wins with ease via knowledge of her entire loadout.
+>PvP: Kikuri flexing Omega. Calls out enemy locations with Wish-Ender, takes her pick of 1v1s via enemy location knowledge and wins with ease via usage of her entire loadout.
 
 Gamma - Defensive player.
 
