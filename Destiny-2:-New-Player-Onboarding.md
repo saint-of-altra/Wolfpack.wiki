@@ -1,4 +1,4 @@
-Welcome to The Dream Team, Guardian! We're a gaming clan who treats eachother like family, and push towards becoming the best of them all. We sharpen iron with iron, growing and persevering to become greater then the potato we once were!
+Welcome to The Dream Team, Guardian! We're a gaming clan who treats eachother like family, and push towards becoming the best of them all. We sharpen iron with iron, growing and persevering to become greater than the potato we once were!
 
 So, you've just risen from the grave, and are interested in playing PvP with us.
 **What this guide aims to accomplish is to get you ready in mind and spirit for Destiny 2's PvP with the rest of us.**
