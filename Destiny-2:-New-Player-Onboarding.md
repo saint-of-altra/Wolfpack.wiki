@@ -57,4 +57,6 @@ Stasis Titan (Behemoth): Very specific use cases, with one strong Exotic and som
 
 
 
-After that you'll want to pick your loadout.
+**After that you'll want to pick your loadout.**
+
+(pending T-1 week from TFS release so people can figure out meta)
