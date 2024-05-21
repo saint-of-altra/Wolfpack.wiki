@@ -1,3 +1,5 @@
+**This is all for fun. None of this is intended to be used over the original Wolfpack tactics.**
+
 Welcome to the R&D department, with your host of the day Saint!
 
 Today we'll be working on a role rework for Beta and Gamma, and a deprecation of Omega.
