@@ -19,6 +19,7 @@ Difficulty goes from 1 - 10 on the scale, with 1 being easiest, and 10 being har
 **Difficulty 1**
 
 Void Titan (Sentinel): Offensive use of Overshield barricades and large area of effect grenades alongside debuffs.
+
 Stasis Warlock (Shadebinder): Large area of effect abilities to freeze enemies in place for easy kills.
 
 **Difficulty 3 - 5** 
